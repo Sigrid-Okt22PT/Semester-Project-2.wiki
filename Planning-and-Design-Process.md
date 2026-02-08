@@ -26,7 +26,7 @@ A **Gantt chart** was created to plan the project timeline.
 
 <img width="1600" height="400" alt="ganttchart-semester-project-2" src="https://github.com/user-attachments/assets/ce638442-dbf9-4e0b-ae9f-ea3e498932c3" />
 
-[Here is a link to the Github Project Board](https://github.com/users/Sigrid-Okt22PT/projects/3)
+[Github Project Board](https://github.com/users/Sigrid-Okt22PT/projects/3)
 ---
 
 ## Design Process
