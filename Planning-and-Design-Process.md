@@ -65,7 +65,13 @@ The design aimed to be clean, modern, and easy to understand.
 
 ### Figma
 [Here is the link to the Figma Design file](https://www.figma.com/design/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?m=auto&t=XKpuztOU2gQp4gJM-1)
+
 [Component page in Figma](https://www.figma.com/design/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?node-id=1-4&p=f)
+
+[Link to wireframes](https://www.figma.com/design/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?node-id=2302-15&t=4zFCxQZRFtMzvjFq-1)
+
+[Go to Figma prototype](https://www.figma.com/proto/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?page-id=0%3A1&node-id=2314-2&p=f&viewport=127%2C567%2C0.12&t=mHyiaEEtexBfzfZz-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=30%3A950)
+
 
 ---
 
