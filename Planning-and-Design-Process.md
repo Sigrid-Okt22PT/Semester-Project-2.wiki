@@ -20,11 +20,13 @@ Core user flow:
 
 ---
 
-## Planning & Gantt Chart
+## Gantt Chart
 
 A **Gantt chart** was created to plan the project timeline. 
 
 <img width="1600" height="400" alt="ganttchart-semester-project-2" src="https://github.com/user-attachments/assets/ce638442-dbf9-4e0b-ae9f-ea3e498932c3" />
+
+--- 
 
 [Github Project Board](https://github.com/users/Sigrid-Okt22PT/projects/3)
 ---
@@ -38,29 +40,30 @@ Initial designs were created in **Figma**, focusing on:
 
 The design aimed to be clean, modern, and easy to understand.
 
-## Colors
+### Colors
 - Navy: #14213D
 - Yellow: #FCA311
 - Light Gray: #E5E5E5
 - White: #FFFFFF
 - Red: #FF0000
 
-## Typography
+### Typography
 - Font family: Jost
 - Headings: Bold, navy
 - Body text: Regular, gray or navy
 
-## Buttons
+### Buttons
 - Primary: Yellow background, navy text
 - Secondary: Navy background, yellow text
 - Destructive: Red background
 
-## Components
+### Components
 - Listing cards
 - Forms with rounded inputs
 - Modals for images
 - Navigation with icons
 
+### Figma
 [Here is the link to the Figma Design file](https://www.figma.com/design/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?m=auto&t=XKpuztOU2gQp4gJM-1)
 
 ---
