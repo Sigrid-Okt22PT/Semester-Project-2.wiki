@@ -38,6 +38,29 @@ Initial designs were created in **Figma**, focusing on:
 
 The design aimed to be clean, modern, and easy to understand.
 
+## Colors
+- Navy: #14213D
+- Yellow: #FCA311
+- Light Gray: #E5E5E5
+- White: #FFFFFF
+- Red: #FF0000
+
+## Typography
+- Font family: Jost
+- Headings: Bold, navy
+- Body text: Regular, gray or navy
+
+## Buttons
+- Primary: Yellow background, navy text
+- Secondary: Navy background, yellow text
+- Destructive: Red background
+
+## Components
+- Listing cards
+- Forms with rounded inputs
+- Modals for images
+- Navigation with icons
+
 [Here is the link to the Figma Design file](https://www.figma.com/design/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?m=auto&t=XKpuztOU2gQp4gJM-1)
 
 ---
@@ -68,15 +91,6 @@ The design considers:
 - Keyboard-accessible actions
 - Clear labels and readable text sizes
 - Visual feedback for disabled or restricted actions
-
----
-
-## Design & Testing
-
-Design and testing were developed together:
-- UI elements include stable `data-*` attributes for testing
-- Layouts were adjusted to work reliably with Playwright tests
-- Clear UI states for logged-in vs logged-out users
 
 ---
 
