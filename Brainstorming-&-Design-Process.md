@@ -1,0 +1,2 @@
+The wiki documents the planning, brainstorming, and design decisions made during the development of Biddy, as part of Semester Project 2.
+The focus is on how decisions were made and why changes occurred during development.
