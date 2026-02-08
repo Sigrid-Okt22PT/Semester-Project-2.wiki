@@ -65,6 +65,7 @@ The design aimed to be clean, modern, and easy to understand.
 
 ### Figma
 [Here is the link to the Figma Design file](https://www.figma.com/design/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?m=auto&t=XKpuztOU2gQp4gJM-1)
+[Component page in Figma](https://www.figma.com/design/MwTi5bF6LF49Rs6P2bIw6S/Semester-Project-2?node-id=1-4&p=f)
 
 ---
 
